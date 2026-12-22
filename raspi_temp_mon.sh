@@ -1,3 +1,5 @@
+#!/bin/bash
+
 # If one of these temperatures is reached, the system is shut down.
 CRIT_TEMP_SOC=85
 CRIT_TEMP_PMIC=70
