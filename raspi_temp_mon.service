@@ -5,6 +5,8 @@ Wants=raspi_temp_mon.timer
 [Service]
 Type=oneshot
 ExecStart=/opt/raspi_temp_mon/raspi_temp_mon.sh
+LogLevelMax=1
+SyslogLevel=2
 
 [Install]
 WantedBy=multi-user.target
