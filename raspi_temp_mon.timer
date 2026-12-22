@@ -1,0 +1,9 @@
+[Unit]
+Description=Periodically monitor SoC and PMIC temperature
+
+[Timer]
+OnBootSec=10
+OnUnitInactiveSec=15
+
+[Install]
+WantedBy=timers.target
