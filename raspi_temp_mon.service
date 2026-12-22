@@ -4,7 +4,7 @@ Wants=raspi_temp_mon.timer
 
 [Service]
 Type=oneshot
-ExecStart=/opt/raspi_temp_monitor/raspi_temp_mon.sh
+ExecStart=/opt/raspi_temp_mon/raspi_temp_mon.sh
 
 [Install]
 WantedBy=multi-user.target
