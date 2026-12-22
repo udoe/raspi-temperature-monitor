@@ -1,7 +1,9 @@
 [Unit]
 Description=Periodically monitor SoC and PMIC temperature
+Requires=raspi_temp_mon.service
 
 [Timer]
+Unit=raspi_temp_mon.service
 OnBootSec=10
 OnUnitInactiveSec=15
 
